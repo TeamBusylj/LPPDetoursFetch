@@ -145294,9 +145294,9 @@
     "type": "BUS",
     "background_color": "#004E96",
     "icon_color": "#FFFFFF",
-    "name": "Villach Hauptbahnhof",
-    "lat": 46.618618,
-    "lon": 13.848445,
+    "name": "Villach Hbf",
+    "lat": 46.617905,
+    "lon": 13.848143,
     "opposite": null,
     "agencies": [
       "INTL-POSTBUS"
@@ -145310,8 +145310,8 @@
     "background_color": "#004E96",
     "icon_color": "#FFFFFF",
     "name": "Jesenice",
-    "lat": 46.436184,
-    "lon": 14.054822,
+    "lat": 46.436565,
+    "lon": 14.054994,
     "opposite": null,
     "agencies": [
       "INTL-POSTBUS"

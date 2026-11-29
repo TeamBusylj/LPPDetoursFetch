@@ -4412,8 +4412,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Budapest-Déli",
-    "lat": 47.499477,
-    "lon": 19.024876,
+    "lat": 47.498535,
+    "lon": 19.025291,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4428,8 +4428,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Budapest-Kelenföld",
-    "lat": 47.464298,
-    "lon": 19.020615,
+    "lat": 47.464355,
+    "lon": 19.020454,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4443,9 +4443,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Tatabánya",
-    "lat": 47.585442,
-    "lon": 18.392895,
+    "name": "Tatabanya",
+    "lat": 47.58493,
+    "lon": 18.393612,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4459,8 +4459,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Tata",
-    "lat": 47.663952,
-    "lon": 18.327875,
+    "lat": 47.66362,
+    "lon": 18.328205,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4473,9 +4473,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Komárom",
-    "lat": 47.749584,
-    "lon": 18.11389,
+    "name": "Komarom",
+    "lat": 47.749592,
+    "lon": 18.114496,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4489,8 +4489,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Szombathely",
-    "lat": 47.23735,
-    "lon": 16.632761,
+    "lat": 47.237534,
+    "lon": 16.63275,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4504,8 +4504,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Szentgotthárd",
-    "lat": 46.957466,
-    "lon": 16.26338,
+    "lat": 46.957409,
+    "lon": 16.263411,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4519,8 +4519,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Csorna",
-    "lat": 47.601959,
-    "lon": 17.248911,
+    "lat": 47.601711,
+    "lon": 17.248592,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4533,9 +4533,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Székesfehérvár",
-    "lat": 47.183018,
-    "lon": 18.424995,
+    "name": "Szekesfehervar",
+    "lat": 47.183327,
+    "lon": 18.425945,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4549,9 +4549,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Várpalota",
-    "lat": 47.194576,
-    "lon": 18.148897,
+    "name": "Varpalota",
+    "lat": 47.194584,
+    "lon": 18.149437,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4565,9 +4565,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Veszprém",
-    "lat": 47.118965,
-    "lon": 17.911404,
+    "name": "Veszprem",
+    "lat": 47.119152,
+    "lon": 17.910854,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4582,8 +4582,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Ajka",
-    "lat": 47.105942,
-    "lon": 17.572863,
+    "lat": 47.105766,
+    "lon": 17.573471,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4598,8 +4598,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Ukk",
-    "lat": 47.04076,
-    "lon": 17.196486,
+    "lat": 47.04073,
+    "lon": 17.196301,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4613,9 +4613,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zalabér-Batyk",
-    "lat": 46.98312,
-    "lon": 17.040792,
+    "name": "Zalaber-Batyk",
+    "lat": 46.982922,
+    "lon": 17.040842,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4629,9 +4629,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Győr",
-    "lat": 47.682083,
-    "lon": 17.634827,
+    "name": "Györ",
+    "lat": 47.68203,
+    "lon": 17.634624,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4644,9 +4644,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zalaszentiván",
-    "lat": 46.88747,
-    "lon": 16.911102,
+    "name": "Zalaszentivan",
+    "lat": 46.887421,
+    "lon": 16.909241,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4661,8 +4661,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zalaegerszeg",
-    "lat": 46.833546,
-    "lon": 16.848337,
+    "lat": 46.83326,
+    "lon": 16.84824,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4679,8 +4679,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Körmend",
-    "lat": 47.016098,
-    "lon": 16.5973,
+    "lat": 47.016129,
+    "lon": 16.597206,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4693,9 +4693,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Alsórönök",
-    "lat": 46.964241,
-    "lon": 16.378111,
+    "name": "Alsorönök",
+    "lat": 46.964127,
+    "lon": 16.378239,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4708,9 +4708,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Andráshida",
-    "lat": 46.863049,
-    "lon": 16.779367,
+    "name": "Andrashida",
+    "lat": 46.864128,
+    "lon": 16.777233,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4725,8 +4725,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Bagod",
-    "lat": 46.874928,
-    "lon": 16.746092,
+    "lat": 46.875069,
+    "lon": 16.745951,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4741,8 +4741,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Budafa",
-    "lat": 46.851482,
-    "lon": 16.624783,
+    "lat": 46.851761,
+    "lon": 16.624821,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4756,9 +4756,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Csákánydoroszló",
-    "lat": 46.978352,
-    "lon": 16.499722,
+    "name": "Csakanydoroszlo",
+    "lat": 46.978481,
+    "lon": 16.500158,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4771,9 +4771,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Egyházasrádóc",
-    "lat": 47.090843,
-    "lon": 16.619736,
+    "name": "Egyhazasradoc",
+    "lat": 47.091251,
+    "lon": 16.619625,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4787,8 +4787,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Haris",
-    "lat": 46.964653,
-    "lon": 16.282642,
+    "lat": 46.964771,
+    "lon": 16.282484,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4801,9 +4801,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Pétfürdő",
-    "lat": 47.167301,
-    "lon": 18.122242,
+    "name": "Petfürdö",
+    "lat": 47.167389,
+    "lon": 18.122002,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4817,9 +4817,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Rátót",
-    "lat": 46.967602,
-    "lon": 16.432989,
+    "name": "Ratot",
+    "lat": 46.967632,
+    "lon": 16.432974,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4832,9 +4832,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Répcelak",
-    "lat": 47.419022,
-    "lon": 17.00906,
+    "name": "Repcelak",
+    "lat": 47.419266,
+    "lon": 17.009102,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4847,9 +4847,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Szombathely-Szőlős",
-    "lat": 47.206409,
-    "lon": 16.64172,
+    "name": "Szombathely-Szölös",
+    "lat": 47.20652,
+    "lon": 16.641756,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4862,9 +4862,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zalacséb-Salomvár",
-    "lat": 46.857834,
-    "lon": 16.661276,
+    "name": "Zalacseb-Salomvar",
+    "lat": 46.857864,
+    "lon": 16.661057,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4879,8 +4879,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zalaegerszeg-Ola",
-    "lat": 46.851593,
-    "lon": 16.835588,
+    "lat": 46.851093,
+    "lon": 16.837173,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4894,9 +4894,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zalalövő",
-    "lat": 46.845444,
-    "lon": 16.57645,
+    "name": "Zalalövö",
+    "lat": 46.846024,
+    "lon": 16.576981,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4913,8 +4913,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zalapatakalja",
-    "lat": 46.845497,
-    "lon": 16.604008,
+    "lat": 46.845287,
+    "lon": 16.603498,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4929,8 +4929,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zalaszentgyörgy",
-    "lat": 46.872211,
-    "lon": 16.71237,
+    "lat": 46.872074,
+    "lon": 16.711332,
     "opposite": null,
     "agencies": [
       "MO",
@@ -4944,9 +4944,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Jánosháza",
-    "lat": 47.115459,
-    "lon": 17.171642,
+    "name": "Janoshaza",
+    "lat": 47.115646,
+    "lon": 17.172218,
     "opposite": null,
     "agencies": [
       "IC",
@@ -4960,9 +4960,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Ják-Balogunyom",
-    "lat": 47.161304,
-    "lon": 16.63026,
+    "name": "Jak-Balogunyom",
+    "lat": 47.161293,
+    "lon": 16.630655,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4975,9 +4975,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Horvátnádalja",
-    "lat": 47.005669,
-    "lon": 16.545769,
+    "name": "Horvatnadalja",
+    "lat": 47.005718,
+    "lon": 16.545788,
     "opposite": null,
     "agencies": [
       "IC"
@@ -4991,8 +4991,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Pankasz",
-    "lat": 46.835964,
-    "lon": 16.496906,
+    "lat": 46.83622,
+    "lon": 16.497219,
     "opposite": null,
     "agencies": [
       "MO",
@@ -5006,9 +5006,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Nagyrákos",
-    "lat": 46.82719,
-    "lon": 16.455753,
+    "name": "Nagyrakos",
+    "lat": 46.82679,
+    "lon": 16.454502,
     "opposite": null,
     "agencies": [
       "MO",
@@ -5022,9 +5022,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Őriszentpéter",
-    "lat": 46.829117,
-    "lon": 16.41613,
+    "name": "Öriszentpeter",
+    "lat": 46.828442,
+    "lon": 16.416649,
     "opposite": null,
     "agencies": [
       "IC",
@@ -5040,9 +5040,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bajánsenye",
-    "lat": 46.818104,
-    "lon": 16.358059,
+    "name": "Bajansenye",
+    "lat": 46.818455,
+    "lon": 16.357985,
     "opposite": null,
     "agencies": [
       "MO",
@@ -5056,9 +5056,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Felsőjánosfa",
+    "name": "Felsöjánosfa",
     "lat": 46.841396,
-    "lon": 16.543493,
+    "lon": 16.543442,
     "opposite": null,
     "agencies": [
       "MO",
@@ -5072,9 +5072,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Opatija-Matulji",
-    "lat": 45.364616,
-    "lon": 14.320992,
+    "name": "Opatija Matulji",
+    "lat": 45.3647,
+    "lon": 14.320976,
     "opposite": null,
     "agencies": []
   },
@@ -5086,8 +5086,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Pula",
-    "lat": 44.879787,
-    "lon": 13.847144,
+    "lat": 44.879707,
+    "lon": 13.847199,
     "opposite": null,
     "agencies": []
   },
@@ -5098,9 +5098,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Nova Gradiška",
-    "lat": 45.253342,
-    "lon": 17.379288,
+    "name": "Nova Gradiska",
+    "lat": 45.253506,
+    "lon": 17.379295,
     "opposite": null,
     "agencies": []
   },
@@ -5112,8 +5112,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Novska",
-    "lat": 45.326778,
-    "lon": 16.977091,
+    "lat": 45.326984,
+    "lon": 16.976749,
     "opposite": null,
     "agencies": []
   },
@@ -5125,8 +5125,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Banova Jaruga",
-    "lat": 45.445641,
-    "lon": 16.876307,
+    "lat": 45.445892,
+    "lon": 16.876303,
     "opposite": null,
     "agencies": []
   },
@@ -5138,8 +5138,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Rijeka",
-    "lat": 45.330002,
-    "lon": 14.430289,
+    "lat": 45.330139,
+    "lon": 14.430339,
     "opposite": null,
     "agencies": []
   },
@@ -5151,8 +5151,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Slavonski Brod",
-    "lat": 45.163544,
-    "lon": 18.011185,
+    "lat": 45.163406,
+    "lon": 18.011408,
     "opposite": null,
     "agencies": []
   },
@@ -5164,8 +5164,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Vinkovci",
-    "lat": 45.300354,
-    "lon": 18.802626,
+    "lat": 45.30022,
+    "lon": 18.802736,
     "opposite": null,
     "agencies": []
   },
@@ -5177,8 +5177,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zagreb Glavni kolodvor",
-    "lat": 45.804447,
-    "lon": 15.978833,
+    "lat": 45.804436,
+    "lon": 15.978704,
     "opposite": null,
     "agencies": [
       "D",
@@ -5196,8 +5196,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Buzet",
-    "lat": 45.426254,
-    "lon": 13.985194,
+    "lat": 45.426224,
+    "lon": 13.98513,
     "opposite": null,
     "agencies": []
   },
@@ -5209,8 +5209,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Cerovlje",
-    "lat": 45.276611,
-    "lon": 14.013771,
+    "lat": 45.276363,
+    "lon": 14.013913,
     "opposite": null,
     "agencies": []
   },
@@ -5222,8 +5222,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Dugo Selo",
-    "lat": 45.801373,
-    "lon": 16.234756,
+    "lat": 45.801334,
+    "lon": 16.233961,
     "opposite": null,
     "agencies": []
   },
@@ -5235,8 +5235,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Kanfanar",
-    "lat": 45.117149,
-    "lon": 13.836706,
+    "lat": 45.117165,
+    "lon": 13.836799,
     "opposite": null,
     "agencies": []
   },
@@ -5247,9 +5247,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Sveti Petar u Šumi",
-    "lat": 45.18504,
-    "lon": 13.867281,
+    "name": "Sveti Petar u Sumi",
+    "lat": 45.185089,
+    "lon": 13.867137,
     "opposite": null,
     "agencies": []
   },
@@ -5260,9 +5260,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Ivanić Grad",
-    "lat": 45.70731,
-    "lon": 16.397974,
+    "name": "Ivanic Grad",
+    "lat": 45.707458,
+    "lon": 16.397835,
     "opposite": null,
     "agencies": []
   },
@@ -5274,8 +5274,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Kutina",
-    "lat": 45.475273,
-    "lon": 16.773726,
+    "lat": 45.47525,
+    "lon": 16.773844,
     "opposite": null,
     "agencies": []
   },
@@ -5287,8 +5287,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Lupoglav",
-    "lat": 45.355522,
-    "lon": 14.105488,
+    "lat": 45.355488,
+    "lon": 14.105316,
     "opposite": null,
     "agencies": []
   },
@@ -5300,8 +5300,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Pazin",
-    "lat": 45.239712,
-    "lon": 13.946066,
+    "lat": 45.239769,
+    "lon": 13.945982,
     "opposite": null,
     "agencies": []
   },
@@ -5312,9 +5312,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Nova Kapela-Batrina",
-    "lat": 45.189819,
-    "lon": 17.650295,
+    "name": "Nova Kapela",
+    "lat": 45.189922,
+    "lon": 17.650337,
     "opposite": null,
     "agencies": []
   },
@@ -5326,8 +5326,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Strizivojna-Vrpolje",
-    "lat": 45.227173,
-    "lon": 18.413549,
+    "lat": 45.227211,
+    "lon": 18.413855,
     "opposite": null,
     "agencies": []
   },
@@ -5339,8 +5339,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zabok",
-    "lat": 46.02393,
-    "lon": 15.902127,
+    "lat": 46.024033,
+    "lon": 15.902044,
     "opposite": null,
     "agencies": [
       "R"
@@ -5353,9 +5353,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Čakovec",
-    "lat": 46.384365,
-    "lon": 16.420519,
+    "name": "Cakovec",
+    "lat": 46.384304,
+    "lon": 16.420641,
     "opposite": null,
     "agencies": [
       "R"
@@ -5368,9 +5368,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zaprešić",
-    "lat": 45.844402,
-    "lon": 15.813168,
+    "name": "Zapresic",
+    "lat": 45.844494,
+    "lon": 15.813185,
     "opposite": null,
     "agencies": [
       "D",
@@ -5387,8 +5387,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Zagreb Zapadni kolodvor",
-    "lat": 45.809113,
-    "lon": 15.954226,
+    "lat": 45.809135,
+    "lon": 15.954217,
     "opposite": null,
     "agencies": [
       "R"
@@ -5401,9 +5401,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Šapjane",
-    "lat": 45.476639,
-    "lon": 14.244383,
+    "name": "Sapjane",
+    "lat": 45.477032,
+    "lon": 14.244352,
     "opposite": null,
     "agencies": []
   },
@@ -5415,8 +5415,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Savski Marof",
-    "lat": 45.872055,
-    "lon": 15.7401,
+    "lat": 45.872063,
+    "lon": 15.739887,
     "opposite": null,
     "agencies": [
       "R"
@@ -5430,8 +5430,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Vodnjan",
-    "lat": 44.966724,
-    "lon": 13.856052,
+    "lat": 44.966732,
+    "lon": 13.855973,
     "opposite": null,
     "agencies": []
   },
@@ -5442,9 +5442,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Đurmanec",
-    "lat": 46.193703,
-    "lon": 15.843239,
+    "name": "Djurmanec",
+    "lat": 46.193695,
+    "lon": 15.843218,
     "opposite": null,
     "agencies": [
       "R"
@@ -5457,9 +5457,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Mursko Središće",
-    "lat": 46.508308,
-    "lon": 16.446415,
+    "name": "Mursko Sredisce",
+    "lat": 46.508739,
+    "lon": 16.446234,
     "opposite": null,
     "agencies": [
       "R"
@@ -5472,9 +5472,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Čakovec-Buzovec",
-    "lat": 46.383789,
-    "lon": 16.445662,
+    "name": "Cakovec-Buzovec",
+    "lat": 46.383774,
+    "lon": 16.445827,
     "opposite": null,
     "agencies": [
       "R"
@@ -5488,8 +5488,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Hromec",
-    "lat": 46.206631,
-    "lon": 15.80853,
+    "lat": 46.206577,
+    "lon": 15.808511,
     "opposite": null,
     "agencies": [
       "R"
@@ -5502,9 +5502,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Vratišinec",
-    "lat": 46.473011,
-    "lon": 16.453638,
+    "name": "Vratisinec",
+    "lat": 46.47316,
+    "lon": 16.453478,
     "opposite": null,
     "agencies": [
       "R"
@@ -5518,8 +5518,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Novo Selo Rok",
-    "lat": 46.429729,
-    "lon": 16.456491,
+    "lat": 46.429634,
+    "lon": 16.456453,
     "opposite": null,
     "agencies": [
       "R"
@@ -5533,8 +5533,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Borut",
-    "lat": 45.304405,
-    "lon": 14.052366,
+    "lat": 45.304428,
+    "lon": 14.052252,
     "opposite": null,
     "agencies": []
   },
@@ -5546,8 +5546,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Brdovec",
-    "lat": 45.86359,
-    "lon": 15.767122,
+    "lat": 45.863754,
+    "lon": 15.766378,
     "opposite": null,
     "agencies": [
       "R"
@@ -5560,9 +5560,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Čabrunići",
-    "lat": 45.041542,
-    "lon": 13.865993,
+    "name": "Cabrunici",
+    "lat": 45.04163,
+    "lon": 13.866086,
     "opposite": null,
     "agencies": []
   },
@@ -5573,9 +5573,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Čabrunići Selo",
-    "lat": 45.030773,
-    "lon": 13.864869,
+    "name": "Cabrunici Selo",
+    "lat": 45.031006,
+    "lon": 13.864998,
     "opposite": null,
     "agencies": []
   },
@@ -5587,8 +5587,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Dukovec",
-    "lat": 46.095993,
-    "lon": 15.896016,
+    "lat": 46.096119,
+    "lon": 15.896003,
     "opposite": null,
     "agencies": [
       "R"
@@ -5602,8 +5602,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Gajnice",
-    "lat": 45.813564,
-    "lon": 15.87291,
+    "lat": 45.81358,
+    "lon": 15.872865,
     "opposite": null,
     "agencies": [
       "R"
@@ -5616,9 +5616,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Galižana",
-    "lat": 44.933804,
-    "lon": 13.871366,
+    "name": "Galizana",
+    "lat": 44.933517,
+    "lon": 13.871506,
     "opposite": null,
     "agencies": []
   },
@@ -5629,9 +5629,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Heki Stajalište",
-    "lat": 45.215477,
-    "lon": 13.887164,
+    "name": "Heki Stajaliste",
+    "lat": 45.215569,
+    "lon": 13.887201,
     "opposite": null,
     "agencies": []
   },
@@ -5643,8 +5643,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Heki",
-    "lat": 45.225151,
-    "lon": 13.894341,
+    "lat": 45.225182,
+    "lon": 13.894438,
     "opposite": null,
     "agencies": []
   },
@@ -5656,8 +5656,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Hum u Istri",
-    "lat": 45.343964,
-    "lon": 14.073106,
+    "lat": 45.343891,
+    "lon": 14.073053,
     "opposite": null,
     "agencies": []
   },
@@ -5668,9 +5668,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Juršići",
-    "lat": 45.024738,
-    "lon": 13.865183,
+    "name": "Jursici",
+    "lat": 45.024899,
+    "lon": 13.865277,
     "opposite": null,
     "agencies": []
   },
@@ -5682,8 +5682,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Krajcar Brijeg",
-    "lat": 45.160019,
-    "lon": 13.862525,
+    "lat": 45.16008,
+    "lon": 13.862544,
     "opposite": null,
     "agencies": []
   },
@@ -5695,8 +5695,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Krapina",
-    "lat": 46.159512,
-    "lon": 15.872086,
+    "lat": 46.159485,
+    "lon": 15.87219,
     "opposite": null,
     "agencies": [
       "R"
@@ -5709,9 +5709,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Kustošija",
-    "lat": 45.810604,
-    "lon": 15.927252,
+    "name": "Kustosija",
+    "lat": 45.810684,
+    "lon": 15.925883,
     "opposite": null,
     "agencies": [
       "R"
@@ -5725,8 +5725,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Novaki",
-    "lat": 45.258915,
-    "lon": 13.989384,
+    "lat": 45.259041,
+    "lon": 13.989517,
     "opposite": null,
     "agencies": []
   },
@@ -5738,8 +5738,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Novoselec",
-    "lat": 45.649223,
-    "lon": 16.529961,
+    "lat": 45.649227,
+    "lon": 16.530012,
     "opposite": null,
     "agencies": []
   },
@@ -5751,8 +5751,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Nugla",
-    "lat": 45.412296,
-    "lon": 14.024351,
+    "lat": 45.412354,
+    "lon": 14.024467,
     "opposite": null,
     "agencies": []
   },
@@ -5763,9 +5763,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Podsused Stajalište",
-    "lat": 45.815552,
-    "lon": 15.836395,
+    "name": "Podsused Stajaliste",
+    "lat": 45.815536,
+    "lon": 15.835856,
     "opposite": null,
     "agencies": [
       "R"
@@ -5778,9 +5778,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Roč",
+    "name": "Roc",
     "lat": 45.400345,
-    "lon": 14.038946,
+    "lon": 14.038921,
     "opposite": null,
     "agencies": []
   },
@@ -5791,9 +5791,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Ročko Polje",
-    "lat": 45.373856,
-    "lon": 14.079901,
+    "name": "Rocko Polje",
+    "lat": 45.373878,
+    "lon": 14.07993,
     "opposite": null,
     "agencies": []
   },
@@ -5804,9 +5804,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Savičenta",
-    "lat": 45.065876,
-    "lon": 13.858712,
+    "name": "Savicenta",
+    "lat": 45.065845,
+    "lon": 13.858858,
     "opposite": null,
     "agencies": []
   },
@@ -5818,8 +5818,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Smoljanci",
-    "lat": 45.091869,
-    "lon": 13.844447,
+    "lat": 45.091789,
+    "lon": 13.844503,
     "opposite": null,
     "agencies": []
   },
@@ -5830,9 +5830,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Šijana",
-    "lat": 44.888489,
-    "lon": 13.866059,
+    "name": "Sijana",
+    "lat": 44.88847,
+    "lon": 13.86605,
     "opposite": null,
     "agencies": []
   },
@@ -5843,9 +5843,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Štrucljevo",
-    "lat": 46.056896,
-    "lon": 15.91189,
+    "name": "Strucljevo",
+    "lat": 46.056305,
+    "lon": 15.911599,
     "opposite": null,
     "agencies": [
       "R"
@@ -5859,8 +5859,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Velika Ves",
-    "lat": 46.115318,
-    "lon": 15.887533,
+    "lat": 46.115551,
+    "lon": 15.887436,
     "opposite": null,
     "agencies": [
       "R"
@@ -5873,9 +5873,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Vrapče",
-    "lat": 45.812275,
-    "lon": 15.896774,
+    "name": "Vrapce",
+    "lat": 45.812229,
+    "lon": 15.896506,
     "opposite": null,
     "agencies": [
       "R"
@@ -5888,9 +5888,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zaprešić-Savska",
-    "lat": 45.854942,
-    "lon": 15.794892,
+    "name": "Zapresic-Savska",
+    "lat": 45.854927,
+    "lon": 15.794865,
     "opposite": null,
     "agencies": [
       "R"
@@ -5903,9 +5903,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Žminj",
-    "lat": 45.146282,
-    "lon": 13.855584,
+    "name": "Zminj",
+    "lat": 45.146362,
+    "lon": 13.855568,
     "opposite": null,
     "agencies": []
   },
@@ -5916,9 +5916,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Žutnica",
-    "lat": 46.18211,
-    "lon": 15.853661,
+    "name": "Zutnica",
+    "lat": 46.182205,
+    "lon": 15.853556,
     "opposite": null,
     "agencies": [
       "R"
@@ -5931,9 +5931,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Sveti Križ Začretje",
-    "lat": 46.076866,
-    "lon": 15.903237,
+    "name": "Sveti Kriz Zacretje",
+    "lat": 46.076916,
+    "lon": 15.903275,
     "opposite": null,
     "agencies": [
       "R"
@@ -5946,9 +5946,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Doliće",
-    "lat": 46.171814,
-    "lon": 15.863297,
+    "name": "Dolice",
+    "lat": 46.171349,
+    "lon": 15.863111,
     "opposite": null,
     "agencies": [
       "R"
@@ -5961,9 +5961,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Vodnjan stajalište",
-    "lat": 44.960758,
-    "lon": 13.855782,
+    "name": "Vodnjan Stajaliste",
+    "lat": 44.960854,
+    "lon": 13.855829,
     "opposite": null,
     "agencies": []
   },
@@ -5975,8 +5975,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Pristava Krapinska",
-    "lat": 46.137192,
-    "lon": 15.877588,
+    "lat": 46.137241,
+    "lon": 15.877557,
     "opposite": null,
     "agencies": [
       "R"
@@ -5989,9 +5989,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Lendava / Lendva",
-    "lat": 46.556614,
-    "lon": 16.446184,
+    "name": "Lendava",
+    "lat": 46.556618,
+    "lon": 16.446321,
     "opposite": null,
     "agencies": [
       "R"
@@ -6020,8 +6020,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Augsburg Hauptbahnhof",
-    "lat": 48.36549,
-    "lon": 10.885692,
+    "lat": 48.365444,
+    "lon": 10.885568,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6034,9 +6034,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Stuttgart Hauptbahnhof",
-    "lat": 48.78561,
-    "lon": 9.183396,
+    "name": "Stuttgart Hbf",
+    "lat": 48.784782,
+    "lon": 9.18276,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6050,8 +6050,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Freilassing",
-    "lat": 47.836891,
-    "lon": 12.976717,
+    "lat": 47.837006,
+    "lon": 12.976792,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6066,8 +6066,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Traunstein",
-    "lat": 47.869743,
-    "lon": 12.638815,
+    "lat": 47.869698,
+    "lon": 12.638887,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6081,8 +6081,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Göppingen",
-    "lat": 48.700348,
-    "lon": 9.652262,
+    "lat": 48.700024,
+    "lon": 9.65197,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6095,9 +6095,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Ulm Hauptbahnhof",
-    "lat": 48.399414,
-    "lon": 9.982602,
+    "name": "Ulm Hbf",
+    "lat": 48.399399,
+    "lon": 9.982611,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6110,9 +6110,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "München Hauptbahnhof",
-    "lat": 48.140724,
-    "lon": 11.556943,
+    "name": "München Hbf",
+    "lat": 48.140415,
+    "lon": 11.558761,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6126,8 +6126,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "München Ost",
-    "lat": 48.12772,
-    "lon": 11.605518,
+    "lat": 48.127438,
+    "lon": 11.604975,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6141,14 +6141,27 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Rosenheim",
-    "lat": 47.850349,
-    "lon": 12.119504,
+    "name": "Rosenheim in Oberbayern",
+    "lat": 47.850021,
+    "lon": 12.119203,
     "opposite": null,
     "agencies": [
       "EC",
       "EN"
     ]
+  },
+  {
+    "id": "U3RvcDpJSlBQOklOVEwtODAwNDE1OA",
+    "gtfs_id": "IJPP:INTL-8004158",
+    "code": null,
+    "type": "RAIL",
+    "background_color": "#00A8EB",
+    "icon_color": "#FFFFFF",
+    "name": "München-Pasing",
+    "lat": 48.149857,
+    "lon": 11.461876,
+    "opposite": null,
+    "agencies": []
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtODAwNDg4NQ",
@@ -6158,8 +6171,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Prien am Chiemsee",
-    "lat": 47.855011,
-    "lon": 12.346969,
+    "lat": 47.855225,
+    "lon": 12.346981,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6172,9 +6185,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Salzburg Hauptbahnhof",
-    "lat": 47.813061,
-    "lon": 13.045853,
+    "name": "Salzburg Hbf",
+    "lat": 47.813057,
+    "lon": 13.045856,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6188,9 +6201,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bruck an der Mur",
-    "lat": 47.413883,
-    "lon": 15.279498,
+    "name": "Bruck/Mur Bahnhof",
+    "lat": 47.413891,
+    "lon": 15.279496,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6203,9 +6216,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Leibnitz",
+    "name": "Leibnitz Bahnhof",
     "lat": 46.779919,
-    "lon": 15.547346,
+    "lon": 15.547347,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6224,9 +6237,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Golling-Abtenau",
-    "lat": 47.600822,
-    "lon": 13.164057,
+    "name": "Golling/Salzach-Abtenau Bahnhof",
+    "lat": 47.600815,
+    "lon": 13.164055,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6239,9 +6252,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bischofshofen",
-    "lat": 47.417904,
-    "lon": 13.219954,
+    "name": "Bischofshofen Bahnhof",
+    "lat": 47.4179,
+    "lon": 13.219959,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6254,9 +6267,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "St. Johann im Pongau",
-    "lat": 47.348415,
-    "lon": 13.194888,
+    "name": "St.Johann im Pongau Bahnhof",
+    "lat": 47.348164,
+    "lon": 13.194861,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6269,9 +6282,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Schwarzach-St. Veit",
-    "lat": 47.318565,
-    "lon": 13.154594,
+    "name": "Schwarzach im Pongau-St.Veit Bahnhof",
+    "lat": 47.318623,
+    "lon": 13.154518,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6285,9 +6298,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Landeck-Zams",
+    "name": "Landeck-Zams Bahnhof",
     "lat": 47.14817,
-    "lon": 10.57837,
+    "lon": 10.57838,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6300,9 +6313,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "St. Anton am Arlberg",
-    "lat": 47.127384,
-    "lon": 10.267319,
+    "name": "St.Anton am Arlberg Bahnhof",
+    "lat": 47.127377,
+    "lon": 10.267326,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6315,9 +6328,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Langen am Arlberg",
-    "lat": 47.131615,
-    "lon": 10.121246,
+    "name": "Langen am Arlberg Bahnhof",
+    "lat": 47.131603,
+    "lon": 10.121251,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6330,9 +6343,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bludenz",
+    "name": "Bludenz Bahnhof",
     "lat": 47.154724,
-    "lon": 9.814895,
+    "lon": 9.81489,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6345,9 +6358,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Spielfeld-Straß",
-    "lat": 46.709518,
-    "lon": 15.629116,
+    "name": "Spielfeld-Straß in Stmk Bahnhof",
+    "lat": 46.709579,
+    "lon": 15.629122,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6368,26 +6381,15 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Rosenbach",
-    "lat": 46.530537,
-    "lon": 14.035091,
+    "name": "Rosenbach b.Villach Bahnhst",
+    "lat": 46.53054,
+    "lon": 14.035092,
     "opposite": null,
     "agencies": [
+      "LP",
+      "MV",
       "RG"
     ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOklOVEwtODEwMDA5MA",
-    "gtfs_id": "IJPP:INTL-8100090",
-    "code": null,
-    "type": "RAIL",
-    "background_color": "#00A8EB",
-    "icon_color": "#FFFFFF",
-    "name": "Bregenz",
-    "lat": 47.503021,
-    "lon": 9.739763,
-    "opposite": null,
-    "agencies": []
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtODEwMDA5Mg",
@@ -6396,9 +6398,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Spittal-Millstättersee",
-    "lat": 46.795734,
-    "lon": 13.487545,
+    "name": "Spittal/Drau-Millstätter See Bahnhof",
+    "lat": 46.795731,
+    "lon": 13.487541,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6412,9 +6414,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Mallnitz-Obervellach",
-    "lat": 46.981907,
-    "lon": 13.176067,
+    "name": "Mallnitz-Obervellach im Mölltal Bahnhof",
+    "lat": 46.981644,
+    "lon": 13.176137,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6428,9 +6430,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bad Gastein",
-    "lat": 47.111771,
-    "lon": 13.131923,
+    "name": "Bad Gastein Bahnhof",
+    "lat": 47.111774,
+    "lon": 13.131928,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6444,9 +6446,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Wörgl Hauptbahnhof",
+    "name": "Wörgl Hbf",
     "lat": 47.491512,
-    "lon": 12.060621,
+    "lon": 12.06062,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6459,9 +6461,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Innsbruck Hauptbahnhof",
-    "lat": 47.263298,
-    "lon": 11.401021,
+    "name": "Innsbruck Hbf",
+    "lat": 47.263042,
+    "lon": 11.401019,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6474,14 +6476,16 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Villach Hauptbahnhof",
-    "lat": 46.618618,
-    "lon": 13.848445,
+    "name": "Villach Hbf",
+    "lat": 46.618614,
+    "lon": 13.848449,
     "opposite": null,
     "agencies": [
       "D",
       "EC",
       "EN",
+      "LP",
+      "MV",
       "RG"
     ]
   },
@@ -6492,9 +6496,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Graz Hauptbahnhof",
+    "name": "Graz Hbf",
     "lat": 47.072399,
-    "lon": 15.416516,
+    "lon": 15.416518,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6514,9 +6518,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Feldbach",
-    "lat": 46.958374,
-    "lon": 15.888572,
+    "name": "Feldbach/Raab Bahnhof",
+    "lat": 46.958542,
+    "lon": 15.88927,
     "opposite": null,
     "agencies": [
       "IC"
@@ -6529,9 +6533,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Fehring",
-    "lat": 46.949509,
-    "lon": 16.013126,
+    "name": "Fehring Bahnhof",
+    "lat": 46.949482,
+    "lon": 16.013123,
     "opposite": null,
     "agencies": [
       "IC"
@@ -6544,9 +6548,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Gleisdorf",
+    "name": "Gleisdorf Bahnhof",
     "lat": 47.099369,
-    "lon": 15.70887,
+    "lon": 15.708865,
     "opposite": null,
     "agencies": [
       "IC"
@@ -6559,9 +6563,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Feldkirch",
-    "lat": 47.240925,
-    "lon": 9.604312,
+    "name": "Feldkirch Bahnhof",
+    "lat": 47.240921,
+    "lon": 9.604309,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6575,8 +6579,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Graz Ostbahnhof",
-    "lat": 47.053421,
-    "lon": 15.448257,
+    "lat": 47.053398,
+    "lon": 15.44825,
     "opposite": null,
     "agencies": [
       "IC"
@@ -6589,9 +6593,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Bleiburg/Pliberk",
+    "name": "Bleiburg Bahnhof",
     "lat": 46.574154,
-    "lon": 14.786594,
+    "lon": 14.78659,
     "opposite": null,
     "agencies": [
       "R"
@@ -6604,8 +6608,8 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Wien Meidling",
-    "lat": 48.17453,
+    "name": "Wien Meidling Bahnhof",
+    "lat": 48.174534,
     "lon": 16.333965,
     "opposite": null,
     "agencies": [
@@ -6619,9 +6623,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Werndorf",
+    "name": "Werndorf Bahnhof",
     "lat": 46.916309,
-    "lon": 15.476966,
+    "lon": 15.476971,
     "opposite": null,
     "agencies": [
       "R",
@@ -6635,9 +6639,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Flughafen Graz-Feldkirchen",
-    "lat": 46.998001,
-    "lon": 15.449436,
+    "name": "Flughafen Graz-Feldkirchen b.Graz Bahnhst",
+    "lat": 46.997997,
+    "lon": 15.449437,
     "opposite": null,
     "agencies": [
       "IR",
@@ -6654,9 +6658,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Ehrenhausen",
-    "lat": 46.727676,
-    "lon": 15.58552,
+    "name": "Ehrenhausen an der Weinstraße Bahnhof",
+    "lat": 46.727665,
+    "lon": 15.585578,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6675,9 +6679,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Jennersdorf",
-    "lat": 46.935051,
-    "lon": 16.139912,
+    "name": "Jennersdorf Bahnhof",
+    "lat": 46.935062,
+    "lon": 16.139017,
     "opposite": null,
     "agencies": [
       "IC"
@@ -6690,9 +6694,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Kalsdorf",
-    "lat": 46.964233,
-    "lon": 15.470114,
+    "name": "Kalsdorf b.Graz Bahnhof",
+    "lat": 46.964294,
+    "lon": 15.47004,
     "opposite": null,
     "agencies": [
       "R",
@@ -6706,9 +6710,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Lebring",
-    "lat": 46.855751,
-    "lon": 15.532116,
+    "name": "Lebring Bahnhst",
+    "lat": 46.854923,
+    "lon": 15.532245,
     "opposite": null,
     "agencies": [
       "R",
@@ -6722,9 +6726,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Graz Puntigam",
-    "lat": 47.030872,
-    "lon": 15.429314,
+    "name": "Graz Puntigam Bahnhof",
+    "lat": 47.030807,
+    "lon": 15.429247,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6743,9 +6747,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Wildon",
-    "lat": 46.883621,
-    "lon": 15.521629,
+    "name": "Wildon Bahnhof",
+    "lat": 46.884186,
+    "lon": 15.521,
     "opposite": null,
     "agencies": [
       "IR",
@@ -6760,9 +6764,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Kaindorf an der Sulm",
+    "name": "Kaindorf/Sulm Bahnhst",
     "lat": 46.802372,
-    "lon": 15.542414,
+    "lon": 15.542412,
     "opposite": null,
     "agencies": [
       "IR",
@@ -6779,9 +6783,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Wien Hauptbahnhof",
-    "lat": 48.18499,
-    "lon": 16.377939,
+    "name": "Wien Hbf",
+    "lat": 48.184986,
+    "lon": 16.377951,
     "opposite": null,
     "agencies": [
       "EC"
@@ -6794,9 +6798,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Feldkirchen-Seiersberg",
-    "lat": 47.012436,
-    "lon": 15.440583,
+    "name": "Feldkirchen b.Graz-Seiersberg Bahnhst",
+    "lat": 47.012604,
+    "lon": 15.440474,
     "opposite": null,
     "agencies": [
       "R",
@@ -6810,9 +6814,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Graz Don Bosco",
-    "lat": 47.058212,
-    "lon": 15.419232,
+    "name": "Graz Don Bosco Bahnhst",
+    "lat": 47.058205,
+    "lon": 15.419503,
     "opposite": null,
     "agencies": [
       "EC",
@@ -6831,8 +6835,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Conegliano",
-    "lat": 45.884697,
-    "lon": 12.298996,
+    "lat": 45.884663,
+    "lon": 12.299104,
     "opposite": null,
     "agencies": [
       "R"
@@ -6846,8 +6850,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Venezia Mestre",
-    "lat": 45.482464,
-    "lon": 12.231702,
+    "lat": 45.481903,
+    "lon": 12.231901,
     "opposite": null,
     "agencies": [
       "R"
@@ -6861,8 +6865,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Gorizia Centrale",
-    "lat": 45.933037,
-    "lon": 13.606853,
+    "lat": 45.933304,
+    "lon": 13.606936,
     "opposite": null,
     "agencies": [
       "R"
@@ -6876,8 +6880,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Pordenone",
-    "lat": 45.95649,
-    "lon": 12.654222,
+    "lat": 45.956352,
+    "lon": 12.653684,
     "opposite": null,
     "agencies": [
       "R"
@@ -6891,8 +6895,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Udine",
-    "lat": 46.055927,
-    "lon": 13.241926,
+    "lat": 46.055782,
+    "lon": 13.242162,
     "opposite": null,
     "agencies": [
       "R"
@@ -6906,8 +6910,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Treviso Centrale",
-    "lat": 45.660057,
-    "lon": 12.245219,
+    "lat": 45.659698,
+    "lon": 12.245133,
     "opposite": null,
     "agencies": [
       "R"
@@ -6920,9 +6924,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Villa Opicina / Opčine",
-    "lat": 45.694443,
-    "lon": 13.791198,
+    "name": "Villa Opicina",
+    "lat": 45.694408,
+    "lon": 13.791754,
     "opposite": null,
     "agencies": [
       "R"
@@ -6935,9 +6939,9 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Zürich Hauptbahnhof",
-    "lat": 47.378101,
-    "lon": 8.539364,
+    "name": "Zürich HB",
+    "lat": 47.378178,
+    "lon": 8.540211,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6951,8 +6955,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Buchs SG",
-    "lat": 47.168713,
-    "lon": 9.478765,
+    "lat": 47.168415,
+    "lon": 9.47864,
     "opposite": null,
     "agencies": [
       "EN"
@@ -6966,8 +6970,8 @@
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
     "name": "Sargans",
-    "lat": 47.045387,
-    "lon": 9.445369,
+    "lat": 47.044823,
+    "lon": 9.44626,
     "opposite": null,
     "agencies": [
       "EN"
