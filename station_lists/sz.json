@@ -6019,7 +6019,7 @@
     "type": "RAIL",
     "background_color": "#00A8EB",
     "icon_color": "#FFFFFF",
-    "name": "Augsburg Hauptbahnhof",
+    "name": "Augsburg Hbf",
     "lat": 48.365444,
     "lon": 10.885568,
     "opposite": null,
@@ -6149,19 +6149,6 @@
       "EC",
       "EN"
     ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOklOVEwtODAwNDE1OA",
-    "gtfs_id": "IJPP:INTL-8004158",
-    "code": null,
-    "type": "RAIL",
-    "background_color": "#00A8EB",
-    "icon_color": "#FFFFFF",
-    "name": "München-Pasing",
-    "lat": 48.149857,
-    "lon": 11.461876,
-    "opposite": null,
-    "agencies": []
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtODAwNDg4NQ",
