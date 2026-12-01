@@ -1,20 +1,5 @@
 [
   {
-    "id": "U3RvcDpJSlBQOjExMjA5NjQ",
-    "gtfs_id": "IJPP:1120964",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Brezovica pri Ljubljani",
-    "lat": 46.024416,
-    "lon": 14.4212339,
-    "opposite": null,
-    "agencies": [
-      "1118"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjA5NjY",
     "gtfs_id": "IJPP:1120966",
     "code": null,
@@ -3207,21 +3192,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjI1NTY",
-    "gtfs_id": "IJPP:1122556",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Novo mesto Kandija",
-    "lat": 45.800429,
-    "lon": 15.1725063,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjI1NjA",
     "gtfs_id": "IJPP:1122560",
     "code": null,
@@ -3381,21 +3351,6 @@
     "name": "Novo mesto Žabja vas",
     "lat": 45.7997144,
     "lon": 15.1816519,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjI2MjA",
-    "gtfs_id": "IJPP:1122620",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Novo mesto Bršljin",
-    "lat": 45.8125399,
-    "lon": 15.1561611,
     "opposite": null,
     "agencies": [
       "1119"
@@ -5569,36 +5524,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjMxNDM",
-    "gtfs_id": "IJPP:1123143",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Atomske toplice",
-    "lat": 46.1579153,
-    "lon": 15.6083809,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjMxNDQ",
-    "gtfs_id": "IJPP:1123144",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Atomske toplice",
-    "lat": 46.1574635,
-    "lon": 15.6083524,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjMxNDc",
     "gtfs_id": "IJPP:1123147",
     "code": null,
@@ -6152,21 +6077,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjMxOTU",
-    "gtfs_id": "IJPP:1123195",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Bašelj",
-    "lat": 46.3143,
-    "lon": 14.4010864,
-    "opposite": null,
-    "agencies": [
-      "1123"
     ]
   },
   {
@@ -11597,21 +11507,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjM2ODI",
-    "gtfs_id": "IJPP:1123682",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Brezniški Potok",
-    "lat": 46.5975315,
-    "lon": 15.3071685,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjM2ODM",
     "gtfs_id": "IJPP:1123683",
     "code": null,
@@ -14964,21 +14859,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjM5ODU",
-    "gtfs_id": "IJPP:1123985",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Černelavci Liškova",
-    "lat": 46.6647855,
-    "lon": 16.1399214,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjM5ODY",
     "gtfs_id": "IJPP:1123986",
     "code": null,
@@ -18031,36 +17911,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQyNTE",
-    "gtfs_id": "IJPP:1124251",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "D.Lakoš",
-    "lat": 46.5536326,
-    "lon": 16.4358064,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQyNTI",
-    "gtfs_id": "IJPP:1124252",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "D.Lakoš",
-    "lat": 46.5527664,
-    "lon": 16.4301056,
-    "opposite": null,
-    "agencies": [
-      "1121"
     ]
   },
   {
@@ -24978,38 +24828,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjQ4NTk",
-    "gtfs_id": "IJPP:1124859",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Fala HE",
-    "lat": 46.5566772,
-    "lon": 15.4588442,
-    "opposite": null,
-    "agencies": [
-      "1119",
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQ4NjA",
-    "gtfs_id": "IJPP:1124860",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Fala HE",
-    "lat": 46.5568209,
-    "lon": 15.4589199,
-    "opposite": null,
-    "agencies": [
-      "1119",
-      "1123"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjQ4NjE",
     "gtfs_id": "IJPP:1124861",
     "code": null,
@@ -26066,51 +25884,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjQ5NDc",
-    "gtfs_id": "IJPP:1124947",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Črnci",
-    "lat": 46.7380995,
-    "lon": 16.0198694,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQ5NDg",
-    "gtfs_id": "IJPP:1124948",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Črnci",
-    "lat": 46.7382294,
-    "lon": 16.0200129,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQ5NTA",
-    "gtfs_id": "IJPP:1124950",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Črnci K",
-    "lat": 46.7403479,
-    "lon": 16.0292604,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjQ5NTE",
     "gtfs_id": "IJPP:1124951",
     "code": null,
@@ -26577,36 +26350,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjQ5ODc",
-    "gtfs_id": "IJPP:1124987",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Lakoš",
-    "lat": 46.5527133,
-    "lon": 16.417678,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjQ5ODg",
-    "gtfs_id": "IJPP:1124988",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Lakoš",
-    "lat": 46.5523302,
-    "lon": 16.4187286,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjQ5OTA",
     "gtfs_id": "IJPP:1124990",
     "code": null,
@@ -26919,36 +26662,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjUwMTg",
-    "gtfs_id": "IJPP:1125018",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Radgona Arcont",
-    "lat": 46.6652445,
-    "lon": 16.0055553,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjUwMTk",
-    "gtfs_id": "IJPP:1125019",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Radgona Arcont",
-    "lat": 46.6643018,
-    "lon": 16.0067418,
-    "opposite": null,
-    "agencies": [
-      "1121"
     ]
   },
   {
@@ -29090,21 +28803,6 @@
     "name": "Gomila/Jiršovcih K",
     "lat": 46.494819,
     "lon": 15.8202272,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjUyMTA",
-    "gtfs_id": "IJPP:1125210",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Gomila/Juršincih",
-    "lat": 46.5076838,
-    "lon": 16.0060937,
     "opposite": null,
     "agencies": [
       "1123"
@@ -36561,66 +36259,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjU4Mzc",
-    "gtfs_id": "IJPP:1125837",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Janževski Vrh Ramska koča",
-    "lat": 46.5542005,
-    "lon": 15.3145679,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU4Mzg",
-    "gtfs_id": "IJPP:1125838",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Janževski Vrh Ramska koča",
-    "lat": 46.5541281,
-    "lon": 15.3145581,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU4Mzk",
-    "gtfs_id": "IJPP:1125839",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Janževski Vrh Zolar",
-    "lat": 46.544756,
-    "lon": 15.297591,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU4NDA",
-    "gtfs_id": "IJPP:1125840",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Janževski Vrh Zolar",
-    "lat": 46.545485,
-    "lon": 15.2976299,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjU4NDQ",
     "gtfs_id": "IJPP:1125844",
     "code": null,
@@ -37833,66 +37471,6 @@
     "opposite": null,
     "agencies": [
       "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU5ODA",
-    "gtfs_id": "IJPP:1125980",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Josipdol",
-    "lat": 46.5320231,
-    "lon": 15.2918776,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU5ODE",
-    "gtfs_id": "IJPP:1125981",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Josipdol K",
-    "lat": 46.5424641,
-    "lon": 15.2951581,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU5ODI",
-    "gtfs_id": "IJPP:1125982",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Josipdol K",
-    "lat": 46.5423145,
-    "lon": 15.2947272,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjU5ODM",
-    "gtfs_id": "IJPP:1125983",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Josipdol K",
-    "lat": 46.5423743,
-    "lon": 15.29504,
-    "opposite": null,
-    "agencies": [
-      "1119"
     ]
   },
   {
@@ -39718,36 +39296,6 @@
     "name": "Kapele tran.",
     "lat": 45.9368617,
     "lon": 15.6857743,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjYxNTM",
-    "gtfs_id": "IJPP:1126153",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Kapla",
-    "lat": 46.2474889,
-    "lon": 15.0089939,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjYxNTQ",
-    "gtfs_id": "IJPP:1126154",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Kapla",
-    "lat": 46.2475972,
-    "lon": 15.0090395,
     "opposite": null,
     "agencies": [
       "1119"
@@ -42408,21 +41956,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjYzOTU",
-    "gtfs_id": "IJPP:1126395",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Kostanjek/Krškem",
-    "lat": 46.0088364,
-    "lon": 15.5414203,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjYzOTc",
     "gtfs_id": "IJPP:1126397",
     "code": null,
@@ -43866,36 +43399,6 @@
     "name": "Križan",
     "lat": 46.615146,
     "lon": 14.9644776,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjY1MzE",
-    "gtfs_id": "IJPP:1126531",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Križe/Pečicah",
-    "lat": 46.0110148,
-    "lon": 15.5605574,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjY1MzI",
-    "gtfs_id": "IJPP:1126532",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Križe/Pečicah",
-    "lat": 46.0109124,
-    "lon": 15.5606309,
     "opposite": null,
     "agencies": [
       "1119"
@@ -46543,36 +46046,6 @@
     "name": "Ledinščica",
     "lat": 46.1105375,
     "lon": 15.5030972,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjY3Nzg",
-    "gtfs_id": "IJPP:1126778",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Lehen na Pohorju",
-    "lat": 46.5560275,
-    "lon": 15.3235052,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjY3Nzk",
-    "gtfs_id": "IJPP:1126779",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Lehen na Pohorju",
-    "lat": 46.555944,
-    "lon": 15.3236236,
     "opposite": null,
     "agencies": [
       "1119"
@@ -52163,69 +51636,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjcyNTk",
-    "gtfs_id": "IJPP:1127259",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Nedelja",
-    "lat": 46.5226762,
-    "lon": 16.0527131,
-    "opposite": null,
-    "agencies": [
-      "1121",
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjcyNjA",
-    "gtfs_id": "IJPP:1127260",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Nedelja K",
-    "lat": 46.5349253,
-    "lon": 16.0549098,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjcyNjE",
-    "gtfs_id": "IJPP:1127261",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Nedelja K",
-    "lat": 46.5349423,
-    "lon": 16.0547699,
-    "opposite": null,
-    "agencies": [
-      "1121",
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjcyNjI",
-    "gtfs_id": "IJPP:1127262",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Nedelja K",
-    "lat": 46.5349704,
-    "lon": 16.0548659,
-    "opposite": null,
-    "agencies": [
-      "1121",
-      "1123"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjcyNjM",
     "gtfs_id": "IJPP:1127263",
     "code": null,
@@ -54789,36 +54199,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjc0OTU",
-    "gtfs_id": "IJPP:1127495",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Merkačev mlin",
-    "lat": 46.5745682,
-    "lon": 14.9224157,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjc0OTY",
-    "gtfs_id": "IJPP:1127496",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Merkačev mlin",
-    "lat": 46.574511,
-    "lon": 14.9224939,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjc0OTc",
     "gtfs_id": "IJPP:1127497",
     "code": null,
@@ -56267,36 +55647,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjc2MzA",
-    "gtfs_id": "IJPP:1127630",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Moravske toplice K",
-    "lat": 46.6855557,
-    "lon": 16.2234957,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjc2MzE",
-    "gtfs_id": "IJPP:1127631",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Moravske toplice K",
-    "lat": 46.6857943,
-    "lon": 16.22217,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjc2MzI",
     "gtfs_id": "IJPP:1127632",
     "code": null,
@@ -57495,36 +56845,6 @@
     "name": "Murska Sobota OŠ I",
     "lat": 46.6617731,
     "lon": 16.154579,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjc3MzI",
-    "gtfs_id": "IJPP:1127732",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Murska Sobota CPŠ",
-    "lat": 46.6613579,
-    "lon": 16.1520218,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjc3MzM",
-    "gtfs_id": "IJPP:1127733",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Murska Sobota CPŠ",
-    "lat": 46.6614934,
-    "lon": 16.1520478,
     "opposite": null,
     "agencies": [
       "1121"
@@ -61109,37 +60429,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjgwODk",
-    "gtfs_id": "IJPP:1128089",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Ožbalt",
-    "lat": 46.5839379,
-    "lon": 15.3918951,
-    "opposite": null,
-    "agencies": [
-      "1119",
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjgwOTA",
-    "gtfs_id": "IJPP:1128090",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Ožbalt",
-    "lat": 46.5838069,
-    "lon": 15.3912603,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjgwOTE",
     "gtfs_id": "IJPP:1128091",
     "code": null,
@@ -62267,36 +61556,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjgxODk",
-    "gtfs_id": "IJPP:1128189",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Perovo",
-    "lat": 45.9709351,
-    "lon": 14.6635681,
-    "opposite": null,
-    "agencies": [
-      "1118"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjgxOTA",
-    "gtfs_id": "IJPP:1128190",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Perovo",
-    "lat": 45.9707772,
-    "lon": 14.6625126,
-    "opposite": null,
-    "agencies": [
-      "1118"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjgxOTM",
     "gtfs_id": "IJPP:1128193",
     "code": null,
@@ -62914,21 +62173,6 @@
     "name": "Petrova vas K",
     "lat": 45.6110934,
     "lon": 15.1678306,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjgyNDA",
-    "gtfs_id": "IJPP:1128240",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Petrovče",
-    "lat": 46.2475184,
-    "lon": 15.1891264,
     "opposite": null,
     "agencies": [
       "1119"
@@ -67274,36 +66518,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjg2MDU",
-    "gtfs_id": "IJPP:1128605",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Podvelka",
-    "lat": 46.5906049,
-    "lon": 15.3266495,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjg2MDY",
-    "gtfs_id": "IJPP:1128606",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Podvelka",
-    "lat": 46.5905598,
-    "lon": 15.326833,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjg2MDc",
     "gtfs_id": "IJPP:1128607",
     "code": null,
@@ -68297,21 +67511,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjg2OTI",
-    "gtfs_id": "IJPP:1128692",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Poljubinj",
-    "lat": 46.1803055,
-    "lon": 13.7514228,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjg2OTc",
     "gtfs_id": "IJPP:1128697",
     "code": null,
@@ -68444,36 +67643,6 @@
     "opposite": null,
     "agencies": [
       "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjg3MDg",
-    "gtfs_id": "IJPP:1128708",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Pondor",
-    "lat": 46.2480758,
-    "lon": 15.0028792,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjg3MDk",
-    "gtfs_id": "IJPP:1128709",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Pondor",
-    "lat": 46.2482026,
-    "lon": 15.0027279,
-    "opposite": null,
-    "agencies": [
-      "1119"
     ]
   },
   {
@@ -71522,36 +70691,6 @@
     "opposite": null,
     "agencies": [
       "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjg5Nzc",
-    "gtfs_id": "IJPP:1128977",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Prosen",
-    "lat": 46.5643578,
-    "lon": 14.9328625,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjg5Nzg",
-    "gtfs_id": "IJPP:1128978",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Prosen",
-    "lat": 46.5643253,
-    "lon": 14.9329564,
-    "opposite": null,
-    "agencies": [
-      "1119"
     ]
   },
   {
@@ -75515,66 +74654,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjkzMTM",
-    "gtfs_id": "IJPP:1129313",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Rečica/Bledu",
-    "lat": 46.3755569,
-    "lon": 14.092858,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjkzMTQ",
-    "gtfs_id": "IJPP:1129314",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Rečica/Bledu",
-    "lat": 46.3754818,
-    "lon": 14.0928266,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjkzMTU",
-    "gtfs_id": "IJPP:1129315",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Rečica/Bledu LIP",
-    "lat": 46.3786943,
-    "lon": 14.087399,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjkzMTY",
-    "gtfs_id": "IJPP:1129316",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Rečica/Bledu LIP",
-    "lat": 46.3784838,
-    "lon": 14.0876059,
-    "opposite": null,
-    "agencies": [
-      "1123"
     ]
   },
   {
@@ -80087,22 +79166,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjk3MjQ",
-    "gtfs_id": "IJPP:1129724",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Selnica ob Dravi",
-    "lat": 46.5506854,
-    "lon": 15.4924803,
-    "opposite": null,
-    "agencies": [
-      "1119",
-      "1123"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjk3MjU",
     "gtfs_id": "IJPP:1129725",
     "code": null,
@@ -80734,21 +79797,6 @@
     "name": "Senadolice",
     "lat": 45.7317297,
     "lon": 13.9592259,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjk3NzM",
-    "gtfs_id": "IJPP:1129773",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Senčak pri Juršincih",
-    "lat": 46.5040152,
-    "lon": 16.001796,
     "opposite": null,
     "agencies": [
       "1123"
@@ -81623,36 +80671,6 @@
     "name": "Šentjur/Celju Cevarna",
     "lat": 46.2111321,
     "lon": 15.4072389,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjk4NTE",
-    "gtfs_id": "IJPP:1129851",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Šentjur/Celju Kmet.Š",
-    "lat": 46.216583,
-    "lon": 15.410869,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjk4NTI",
-    "gtfs_id": "IJPP:1129852",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Šentjur/Celju Kmet.Š",
-    "lat": 46.2166653,
-    "lon": 15.4089722,
     "opposite": null,
     "agencies": [
       "1119"
@@ -86682,36 +85700,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMzAyNzg",
-    "gtfs_id": "IJPP:1130278",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Solčava Oprešnik",
-    "lat": 46.4094484,
-    "lon": 14.7021012,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzAyNzk",
-    "gtfs_id": "IJPP:1130279",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Solčava Oprešnik",
-    "lat": 46.4095107,
-    "lon": 14.7021867,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMzAyODE",
     "gtfs_id": "IJPP:1130281",
     "code": null,
@@ -87721,36 +86709,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMzAzODI",
-    "gtfs_id": "IJPP:1130382",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Sp.Jablanica",
-    "lat": 46.0448745,
-    "lon": 14.8679767,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzAzODM",
-    "gtfs_id": "IJPP:1130383",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Sp.Jablanica",
-    "lat": 46.0448577,
-    "lon": 14.8678084,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMzAzODQ",
     "gtfs_id": "IJPP:1130384",
     "code": null,
@@ -88711,36 +87669,6 @@
     "name": "Sp.Rečica/Savinji",
     "lat": 46.316442,
     "lon": 14.9350154,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA0NjI",
-    "gtfs_id": "IJPP:1130462",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Sp.Šapole",
-    "lat": 46.0059634,
-    "lon": 15.5628929,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA0NjM",
-    "gtfs_id": "IJPP:1130463",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Sp.Šapole",
-    "lat": 46.0059577,
-    "lon": 15.5627972,
     "opposite": null,
     "agencies": [
       "1119"
@@ -90578,36 +89506,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA2MTE",
-    "gtfs_id": "IJPP:1130611",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "St.Nova vas",
-    "lat": 46.5815478,
-    "lon": 16.1197227,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA2MTI",
-    "gtfs_id": "IJPP:1130612",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "St.Nova vas",
-    "lat": 46.5813382,
-    "lon": 16.1196441,
-    "opposite": null,
-    "agencies": [
-      "1121"
     ]
   },
   {
@@ -92605,36 +91503,6 @@
     "opposite": null,
     "agencies": [
       "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA3OTE",
-    "gtfs_id": "IJPP:1130791",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Strojna",
-    "lat": 46.5899869,
-    "lon": 14.928199,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzA3OTI",
-    "gtfs_id": "IJPP:1130792",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Strojna",
-    "lat": 46.5898482,
-    "lon": 14.9283706,
-    "opposite": null,
-    "agencies": [
-      "1119"
     ]
   },
   {
@@ -95294,36 +94162,6 @@
     "name": "Tolsti vrh",
     "lat": 46.5560877,
     "lon": 14.9889839,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzEwMjE",
-    "gtfs_id": "IJPP:1131021",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Tolsti vrh Strojna",
-    "lat": 46.5668789,
-    "lon": 14.9462303,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzEwMjI",
-    "gtfs_id": "IJPP:1131022",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Tolsti vrh Strojna",
-    "lat": 46.5668401,
-    "lon": 14.9461435,
     "opposite": null,
     "agencies": [
       "1119"
@@ -100934,36 +99772,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMzE1MzQ",
-    "gtfs_id": "IJPP:1131534",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Vidina rampa",
-    "lat": 46.2168635,
-    "lon": 15.7299719,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzE1MzU",
-    "gtfs_id": "IJPP:1131535",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Vidina rampa",
-    "lat": 46.2168013,
-    "lon": 15.729914,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMzE1Mzc",
     "gtfs_id": "IJPP:1131537",
     "code": null,
@@ -103339,21 +102147,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMzE3Mzg",
-    "gtfs_id": "IJPP:1131738",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Vrh nad Laškim",
-    "lat": 46.1285634,
-    "lon": 15.2869571,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMzE3NDA",
     "gtfs_id": "IJPP:1131740",
     "code": null,
@@ -104279,21 +103072,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMzE4MzA",
-    "gtfs_id": "IJPP:1131830",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Vuhred HE",
-    "lat": 46.5885308,
-    "lon": 15.2729673,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMzE4MzE",
     "gtfs_id": "IJPP:1131831",
     "code": null,
@@ -104428,21 +103206,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzE4NDM",
-    "gtfs_id": "IJPP:1131843",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Vuzmetinci",
-    "lat": 46.4644338,
-    "lon": 16.2294249,
-    "opposite": null,
-    "agencies": [
-      "1123"
     ]
   },
   {
@@ -105793,21 +104556,6 @@
     "agencies": [
       "1119",
       "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMzE5NTM",
-    "gtfs_id": "IJPP:1131953",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Zagorje ob S.ŽP",
-    "lat": 46.1208805,
-    "lon": 14.9916009,
-    "opposite": null,
-    "agencies": [
-      "1119"
     ]
   },
   {
@@ -113987,36 +112735,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNTAzNDI",
-    "gtfs_id": "IJPP:1150342",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Cezanjevci",
-    "lat": 46.5201987,
-    "lon": 16.1516934,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNTAzNDU",
-    "gtfs_id": "IJPP:1150345",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Krapje",
-    "lat": 46.5619529,
-    "lon": 16.1977214,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNTAzNTM",
     "gtfs_id": "IJPP:1150353",
     "code": null,
@@ -114191,36 +112909,6 @@
     "name": "Mota",
     "lat": 46.5485523,
     "lon": 16.224284,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNTAzNjc",
-    "gtfs_id": "IJPP:1150367",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Krapje K",
-    "lat": 46.5594616,
-    "lon": 16.2059839,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNTAzNjk",
-    "gtfs_id": "IJPP:1150369",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Krapje",
-    "lat": 46.5620424,
-    "lon": 16.1975695,
     "opposite": null,
     "agencies": [
       "1121"
@@ -120345,36 +119033,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNjQ5NDU",
-    "gtfs_id": "IJPP:1164945",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Polana",
-    "lat": 46.5762767,
-    "lon": 16.36254,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjQ5NDY",
-    "gtfs_id": "IJPP:1164946",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M.Polana",
-    "lat": 46.5764892,
-    "lon": 16.3624274,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNjQ5Njg",
     "gtfs_id": "IJPP:1164968",
     "code": null,
@@ -122873,36 +121531,6 @@
     "name": "Zdole Center",
     "lat": 45.977564,
     "lon": 15.545694,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjU0ODY",
-    "gtfs_id": "IJPP:1165486",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Zdole kapela",
-    "lat": 45.979882,
-    "lon": 15.54469,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjU0ODc",
-    "gtfs_id": "IJPP:1165487",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Zdole kapela",
-    "lat": 45.979873,
-    "lon": 15.544798,
     "opposite": null,
     "agencies": [
       "1119"
@@ -126617,51 +125245,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNjY0NjA",
-    "gtfs_id": "IJPP:1166460",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Velika vas pri Krškem",
-    "lat": 45.9194287,
-    "lon": 15.4579482,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY0NjE",
-    "gtfs_id": "IJPP:1166461",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Velika vas pri Krškem",
-    "lat": 45.919938,
-    "lon": 15.457528,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY0NjI",
-    "gtfs_id": "IJPP:1166462",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Velika vas pri Krškem",
-    "lat": 45.9197766,
-    "lon": 15.457781,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNjY0NjM",
     "gtfs_id": "IJPP:1166463",
     "code": null,
@@ -128109,36 +126692,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNjY3Njg",
-    "gtfs_id": "IJPP:1166768",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Atomske Toplice Aqualuna",
-    "lat": 46.1663215,
-    "lon": 15.6036538,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY3Njk",
-    "gtfs_id": "IJPP:1166769",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Atomske Toplice Aqualuna",
-    "lat": 46.1653571,
-    "lon": 15.6028419,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNjY3NzA",
     "gtfs_id": "IJPP:1166770",
     "code": null,
@@ -128256,22 +126809,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY3OTI",
-    "gtfs_id": "IJPP:1166792",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "G.Radgona",
-    "lat": 46.67669,
-    "lon": 15.992087,
-    "opposite": null,
-    "agencies": [
-      "1121",
-      "1123"
     ]
   },
   {
@@ -128404,36 +126941,6 @@
     "name": "Vojnik Keršova",
     "lat": 46.288073,
     "lon": 15.30465,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY4MzQ",
-    "gtfs_id": "IJPP:1166834",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Radlje ob Dravi ZD",
-    "lat": 46.613405,
-    "lon": 15.23041,
-    "opposite": null,
-    "agencies": [
-      "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjY4MzU",
-    "gtfs_id": "IJPP:1166835",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Radlje ob Dravi ZD",
-    "lat": 46.613238,
-    "lon": 15.230982,
     "opposite": null,
     "agencies": [
       "1119"
@@ -133705,36 +132212,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNjc1MTg",
-    "gtfs_id": "IJPP:1167518",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M. Sobota Lendavska ul. II",
-    "lat": 46.6678053,
-    "lon": 16.1776579,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjc1MTk",
-    "gtfs_id": "IJPP:1167519",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M. Sobota Lendavska ul. II",
-    "lat": 46.6675346,
-    "lon": 16.1774953,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNjc1MjE",
     "gtfs_id": "IJPP:1167521",
     "code": null,
@@ -133855,36 +132332,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExNjc1MzQ",
-    "gtfs_id": "IJPP:1167534",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M. Sobota Lendavska ul. I",
-    "lat": 46.6642114,
-    "lon": 16.1675607,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjc1MzU",
-    "gtfs_id": "IJPP:1167535",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "M. Sobota Lendavska ul. I",
-    "lat": 46.664115,
-    "lon": 16.1676621,
-    "opposite": null,
-    "agencies": [
-      "1121"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExNjc1Mzc",
     "gtfs_id": "IJPP:1167537",
     "code": null,
@@ -133990,36 +132437,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjc1NDg",
-    "gtfs_id": "IJPP:1167548",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Kranj Zlato Polje P+R",
-    "lat": 46.24931,
-    "lon": 14.3474836,
-    "opposite": null,
-    "agencies": [
-      "1123"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExNjc1NDk",
-    "gtfs_id": "IJPP:1167549",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Kranj Zlato Polje P+R",
-    "lat": 46.2505324,
-    "lon": 14.346165,
-    "opposite": null,
-    "agencies": [
-      "1123"
     ]
   },
   {

@@ -1,39 +1,5 @@
 [
   {
-    "id": "U3RvcDpJSlBQOjExMjA5NjQ",
-    "gtfs_id": "IJPP:1120964",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Brezovica pri Ljubljani",
-    "lat": 46.024416,
-    "lon": 14.4212339,
-    "opposite": "IJPP:1120966",
-    "routes": [
-      {
-        "name": "45",
-        "color": "#207C4C"
-      },
-      {
-        "name": "46",
-        "color": "#207C4C"
-      },
-      {
-        "name": "47",
-        "color": "#207C4C"
-      },
-      {
-        "name": "48",
-        "color": "#207C4C"
-      },
-      {
-        "name": "54",
-        "color": "#207C4C"
-      }
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjA5NjY",
     "gtfs_id": "IJPP:1120966",
     "code": null,
@@ -4586,50 +4552,6 @@
       {
         "name": "73",
         "color": "#D9AC08"
-      }
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjgxODk",
-    "gtfs_id": "IJPP:1128189",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Perovo",
-    "lat": 45.9709351,
-    "lon": 14.6635681,
-    "opposite": "IJPP:1128189",
-    "routes": [
-      {
-        "name": "68",
-        "color": "#207C4C"
-      },
-      {
-        "name": "72",
-        "color": "#41917F"
-      }
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjgxOTA",
-    "gtfs_id": "IJPP:1128190",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Perovo",
-    "lat": 45.9707772,
-    "lon": 14.6625126,
-    "opposite": null,
-    "routes": [
-      {
-        "name": "68",
-        "color": "#207C4C"
-      },
-      {
-        "name": "72",
-        "color": "#41917F"
       }
     ]
   },
@@ -15798,6 +15720,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -15886,6 +15812,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "16",
@@ -17820,6 +17750,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "27",
+        "color": "#589786"
       }
     ]
   },
@@ -18738,6 +18672,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "11",
@@ -20624,6 +20562,10 @@
         "color": "#829fc3"
       },
       {
+        "name": "N9",
+        "color": "#000000"
+      },
+      {
         "name": "11",
         "color": "#e2bb46"
       },
@@ -20742,6 +20684,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "16",
@@ -21508,6 +21454,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -21818,6 +21768,10 @@
         "color": "#829fc3"
       },
       {
+        "name": "N9",
+        "color": "#000000"
+      },
+      {
         "name": "11",
         "color": "#e2bb46"
       },
@@ -21920,6 +21874,10 @@
       {
         "name": "2",
         "color": "#7f7b3f"
+      },
+      {
+        "name": "27",
+        "color": "#589786"
       }
     ]
   },
@@ -22506,6 +22464,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -22910,6 +22872,10 @@
         "color": "#829fc3"
       },
       {
+        "name": "27",
+        "color": "#589786"
+      },
+      {
         "name": "SŽ",
         "color": "#666666"
       }
@@ -23020,6 +22986,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -23182,6 +23152,10 @@
       {
         "name": "14",
         "color": "#da5894"
+      },
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -25534,6 +25508,10 @@
         "color": "#829fc3"
       },
       {
+        "name": "N9",
+        "color": "#000000"
+      },
+      {
         "name": "11",
         "color": "#e2bb46"
       },
@@ -25902,6 +25880,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -25946,6 +25928,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -26204,6 +26190,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -26330,6 +26320,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "11",
@@ -26536,6 +26530,10 @@
       {
         "name": "14",
         "color": "#da5894"
+      },
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -26826,6 +26824,10 @@
       {
         "name": "14",
         "color": "#da5894"
+      },
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -27038,6 +27040,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "27",
+        "color": "#589786"
       }
     ]
   },
@@ -27394,6 +27400,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "11",
@@ -28390,6 +28400,10 @@
       {
         "name": "14",
         "color": "#da5894"
+      },
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -28860,6 +28874,24 @@
       {
         "name": "11",
         "color": "#e2bb46"
+      }
+    ]
+  },
+  {
+    "id": "U3RvcDpMUFA6ZGI5ZjcxMzAtMGJjMi00ZjNlLWI4Y2QtMDdjZmU5NmIxZjhm",
+    "gtfs_id": "LPP:db9f7130-0bc2-4f3e-b8cd-07cfe96b1f8f",
+    "code": "300015",
+    "type": "BUS",
+    "background_color": "#016A42",
+    "icon_color": "#FFFFFF",
+    "name": "KOLODVOR",
+    "lat": 46.057991,
+    "lon": 14.514928,
+    "opposite": null,
+    "routes": [
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -30260,6 +30292,10 @@
       {
         "name": "2",
         "color": "#7f7b3f"
+      },
+      {
+        "name": "27",
+        "color": "#589786"
       }
     ]
   },
@@ -30278,6 +30314,10 @@
       {
         "name": "14",
         "color": "#da5894"
+      },
+      {
+        "name": "18",
+        "color": "#765033"
       }
     ]
   },
@@ -30336,6 +30376,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "27",
+        "color": "#589786"
       }
     ]
   },
@@ -30372,6 +30416,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -30778,6 +30826,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       }
     ]
   },
@@ -31160,6 +31212,10 @@
       {
         "name": "9",
         "color": "#829fc3"
+      },
+      {
+        "name": "N9",
+        "color": "#000000"
       },
       {
         "name": "11",

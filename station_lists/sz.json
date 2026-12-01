@@ -2330,21 +2330,6 @@
     ]
   },
   {
-    "id": "U3RvcDpJSlBQOjExMjI5MjU",
-    "gtfs_id": "IJPP:1122925",
-    "code": null,
-    "type": "RAIL",
-    "background_color": "#00A8EB",
-    "icon_color": "#FFFFFF",
-    "name": "Trbonje",
-    "lat": 46.5948985,
-    "lon": 15.124601,
-    "opposite": null,
-    "agencies": [
-      "LP"
-    ]
-  },
-  {
     "id": "U3RvcDpJSlBQOjExMjI5MjY",
     "gtfs_id": "IJPP:1122926",
     "code": null,
@@ -3205,21 +3190,6 @@
     "name": "Polzela",
     "lat": 46.2826198,
     "lon": 15.0659445,
-    "opposite": null,
-    "agencies": [
-      "LP"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOjExMjI5ODM",
-    "gtfs_id": "IJPP:1122983",
-    "code": null,
-    "type": "RAIL",
-    "background_color": "#00A8EB",
-    "icon_color": "#FFFFFF",
-    "name": "Šmartno ob Paki",
-    "lat": 46.3280697,
-    "lon": 15.0378596,
     "opposite": null,
     "agencies": [
       "LP"
@@ -6151,6 +6121,21 @@
     ]
   },
   {
+    "id": "U3RvcDpJSlBQOklOVEwtODAwNDE1OA",
+    "gtfs_id": "IJPP:INTL-8004158",
+    "code": null,
+    "type": "RAIL",
+    "background_color": "#00A8EB",
+    "icon_color": "#FFFFFF",
+    "name": "München-Pasing",
+    "lat": 48.149857,
+    "lon": 11.461876,
+    "opposite": null,
+    "agencies": [
+      "EN"
+    ]
+  },
+  {
     "id": "U3RvcDpJSlBQOklOVEwtODAwNDg4NQ",
     "gtfs_id": "IJPP:INTL-8004885",
     "code": null,
@@ -6585,6 +6570,7 @@
     "lon": 14.78659,
     "opposite": null,
     "agencies": [
+      "LP",
       "R"
     ]
   },
