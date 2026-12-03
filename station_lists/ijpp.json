@@ -142740,6 +142740,21 @@
     ]
   },
   {
+    "id": "U3RvcDpJSlBQOjExNjg5Njg",
+    "gtfs_id": "IJPP:1168968",
+    "code": null,
+    "type": "BUS",
+    "background_color": "#004E96",
+    "icon_color": "#FFFFFF",
+    "name": "Bloška Polica",
+    "lat": 45.7613343,
+    "lon": 14.4701356,
+    "opposite": null,
+    "agencies": [
+      "1119"
+    ]
+  },
+  {
     "id": "U3RvcDpJSlBQOjExNjg5Njk",
     "gtfs_id": "IJPP:1168969",
     "code": null,
@@ -143702,36 +143717,6 @@
     "opposite": null,
     "agencies": [
       "1119"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOklOVEwtQlVTLTI5MjAyMg",
-    "gtfs_id": "IJPP:INTL-BUS-292022",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Villach Hbf",
-    "lat": 46.617905,
-    "lon": 13.848143,
-    "opposite": null,
-    "agencies": [
-      "INTL-POSTBUS"
-    ]
-  },
-  {
-    "id": "U3RvcDpJSlBQOklOVEwtQlVTLTc5ODEwMDE",
-    "gtfs_id": "IJPP:INTL-BUS-7981001",
-    "code": null,
-    "type": "BUS",
-    "background_color": "#004E96",
-    "icon_color": "#FFFFFF",
-    "name": "Jesenice",
-    "lat": 46.436565,
-    "lon": 14.054994,
-    "opposite": null,
-    "agencies": [
-      "INTL-POSTBUS"
     ]
   }
 ]
