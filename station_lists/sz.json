@@ -63,6 +63,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -79,6 +80,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -114,6 +116,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -130,6 +133,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -166,6 +170,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -182,6 +187,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -198,6 +204,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -236,6 +243,7 @@
     "agencies": [
       "IC",
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -290,6 +298,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -324,6 +333,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -340,6 +350,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -356,6 +367,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -372,6 +384,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -388,6 +401,7 @@
     "opposite": null,
     "agencies": [
       "LPV",
+      "MV",
       "RG"
     ]
   },
@@ -535,6 +549,7 @@
     "lon": 14.2584742,
     "opposite": null,
     "agencies": [
+      "EC",
       "LP",
       "LPV",
       "RG"
@@ -2450,6 +2465,7 @@
       "LPV",
       "MO",
       "R",
+      "RG",
       "S"
     ]
   },
@@ -2961,7 +2977,8 @@
     "opposite": null,
     "agencies": [
       "LP",
-      "MO"
+      "MO",
+      "R"
     ]
   },
   {
@@ -2977,7 +2994,8 @@
     "opposite": null,
     "agencies": [
       "LP",
-      "MO"
+      "MO",
+      "R"
     ]
   },
   {
@@ -3040,7 +3058,8 @@
     "opposite": null,
     "agencies": [
       "LP",
-      "MO"
+      "MO",
+      "R"
     ]
   },
   {
@@ -5047,7 +5066,9 @@
     "lat": 45.3647,
     "lon": 14.320976,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAwMw",
@@ -5060,7 +5081,9 @@
     "lat": 44.879707,
     "lon": 13.847199,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAwOA",
@@ -5073,7 +5096,9 @@
     "lat": 45.253506,
     "lon": 17.379295,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAwOQ",
@@ -5086,7 +5111,9 @@
     "lat": 45.326984,
     "lon": 16.976749,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAxMA",
@@ -5099,7 +5126,9 @@
     "lat": 45.445892,
     "lon": 16.876303,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAxMw",
@@ -5112,7 +5141,9 @@
     "lat": 45.330139,
     "lon": 14.430339,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAxNQ",
@@ -5125,7 +5156,9 @@
     "lat": 45.163406,
     "lon": 18.011408,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAxOA",
@@ -5138,7 +5171,9 @@
     "lat": 45.30022,
     "lon": 18.802736,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAyMA",
@@ -5155,6 +5190,7 @@
       "D",
       "EC",
       "EN",
+      "MV",
       "R",
       "RG"
     ]
@@ -5170,7 +5206,9 @@
     "lat": 45.426224,
     "lon": 13.98513,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAyMg",
@@ -5183,7 +5221,9 @@
     "lat": 45.276363,
     "lon": 14.013913,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAyNA",
@@ -5196,7 +5236,9 @@
     "lat": 45.801334,
     "lon": 16.233961,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAyNw",
@@ -5209,7 +5251,9 @@
     "lat": 45.117165,
     "lon": 13.836799,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAyOQ",
@@ -5222,7 +5266,9 @@
     "lat": 45.185089,
     "lon": 13.867137,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAzMg",
@@ -5235,7 +5281,9 @@
     "lat": 45.707458,
     "lon": 16.397835,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAzNA",
@@ -5248,7 +5296,9 @@
     "lat": 45.47525,
     "lon": 16.773844,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDAzOA",
@@ -5261,7 +5311,9 @@
     "lat": 45.355488,
     "lon": 14.105316,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDA0NA",
@@ -5274,7 +5326,9 @@
     "lat": 45.239769,
     "lon": 13.945982,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDA0Ng",
@@ -5287,7 +5341,9 @@
     "lat": 45.189922,
     "lon": 17.650337,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDA0Nw",
@@ -5300,7 +5356,9 @@
     "lat": 45.227211,
     "lon": 18.413855,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDA1Mg",
@@ -5314,6 +5372,7 @@
     "lon": 15.902044,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5329,6 +5388,7 @@
     "lon": 16.420641,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5347,7 +5407,9 @@
       "D",
       "EC",
       "EN",
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5362,7 +5424,9 @@
     "lon": 15.954217,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5376,7 +5440,9 @@
     "lat": 45.477032,
     "lon": 14.244352,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDA4NA",
@@ -5390,7 +5456,9 @@
     "lon": 15.739887,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5404,7 +5472,9 @@
     "lat": 44.966732,
     "lon": 13.855973,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDEwNQ",
@@ -5418,6 +5488,8 @@
     "lon": 15.843218,
     "opposite": null,
     "agencies": [
+      "LP",
+      "MO",
       "R"
     ]
   },
@@ -5463,6 +5535,8 @@
     "lon": 15.808511,
     "opposite": null,
     "agencies": [
+      "LP",
+      "MO",
       "R"
     ]
   },
@@ -5507,7 +5581,9 @@
     "lat": 45.304428,
     "lon": 14.052252,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDIyMQ",
@@ -5521,7 +5597,9 @@
     "lon": 15.766378,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5535,7 +5613,9 @@
     "lat": 45.04163,
     "lon": 13.866086,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDI0NA",
@@ -5548,7 +5628,9 @@
     "lat": 45.031006,
     "lon": 13.864998,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDI4MA",
@@ -5562,6 +5644,7 @@
     "lon": 15.896003,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5577,7 +5660,9 @@
     "lon": 15.872865,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5591,7 +5676,9 @@
     "lat": 44.933517,
     "lon": 13.871506,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMwMQ",
@@ -5604,7 +5691,9 @@
     "lat": 45.215569,
     "lon": 13.887201,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMwMg",
@@ -5617,7 +5706,9 @@
     "lat": 45.225182,
     "lon": 13.894438,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMwOA",
@@ -5630,7 +5721,9 @@
     "lat": 45.343891,
     "lon": 14.073053,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMyMA",
@@ -5643,7 +5736,9 @@
     "lat": 45.024899,
     "lon": 13.865277,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMzNw",
@@ -5656,7 +5751,9 @@
     "lat": 45.16008,
     "lon": 13.862544,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDMzOA",
@@ -5670,6 +5767,7 @@
     "lon": 15.87219,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5685,7 +5783,9 @@
     "lon": 15.925883,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5699,7 +5799,9 @@
     "lat": 45.259041,
     "lon": 13.989517,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQwNw",
@@ -5712,7 +5814,9 @@
     "lat": 45.649227,
     "lon": 16.530012,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "RG"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQwOA",
@@ -5725,7 +5829,9 @@
     "lat": 45.412354,
     "lon": 14.024467,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQ0Mg",
@@ -5739,7 +5845,9 @@
     "lon": 15.835856,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5753,7 +5861,9 @@
     "lat": 45.400345,
     "lon": 14.038921,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQ2OQ",
@@ -5766,7 +5876,9 @@
     "lat": 45.373878,
     "lon": 14.07993,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQ3OQ",
@@ -5779,7 +5891,9 @@
     "lat": 45.065845,
     "lon": 13.858858,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDQ5MQ",
@@ -5792,7 +5906,9 @@
     "lat": 45.091789,
     "lon": 13.844503,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDUxMw",
@@ -5805,7 +5921,9 @@
     "lat": 44.88847,
     "lon": 13.86605,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDUyMQ",
@@ -5819,6 +5937,7 @@
     "lon": 15.911599,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5834,6 +5953,7 @@
     "lon": 15.887436,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5849,7 +5969,9 @@
     "lon": 15.896506,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5864,7 +5986,9 @@
     "lon": 15.794865,
     "opposite": null,
     "agencies": [
-      "R"
+      "MV",
+      "R",
+      "RG"
     ]
   },
   {
@@ -5878,7 +6002,9 @@
     "lat": 45.146362,
     "lon": 13.855568,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzgwMDU4Mg",
@@ -5892,6 +6018,7 @@
     "lon": 15.853556,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5907,6 +6034,7 @@
     "lon": 15.903275,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5922,6 +6050,7 @@
     "lon": 15.863111,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -5936,7 +6065,9 @@
     "lat": 44.960854,
     "lon": 13.855829,
     "opposite": null,
-    "agencies": []
+    "agencies": [
+      "MV"
+    ]
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtNzg3NDYxMQ",
@@ -5950,6 +6081,7 @@
     "lon": 15.877557,
     "opposite": null,
     "agencies": [
+      "MO",
       "R"
     ]
   },
@@ -6132,9 +6264,7 @@
     "lat": 48.149857,
     "lon": 11.461876,
     "opposite": null,
-    "agencies": [
-      "EN"
-    ]
+    "agencies": []
   },
   {
     "id": "U3RvcDpJSlBQOklOVEwtODAwNDg4NQ",
@@ -6726,7 +6856,6 @@
     "lon": 15.521,
     "opposite": null,
     "agencies": [
-      "IR",
       "R",
       "S"
     ]
@@ -6903,6 +7032,7 @@
     "lon": 13.791754,
     "opposite": null,
     "agencies": [
+      "LPV",
       "R"
     ]
   },
