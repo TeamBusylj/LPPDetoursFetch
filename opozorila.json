@@ -1,26 +1,6 @@
 {
   "detours": [
     {
-      "title": "Obvoz linij 1, 2, N3, N3B, 3G, 6, 6B, 9, 11B, 19B, 19I in 27",
-      "date": "29.12.2026",
-      "url": "https://www.lpp.si/obvoz/obvoz-linij-1-2-n3-n3b-3g-6-6b-9-11b-19b-19i-in-27/",
-      "lines": [
-        "1",
-        "2",
-        "N3",
-        "N3B",
-        "3G",
-        "6",
-        "6B",
-        "9",
-        "11B",
-        "19B",
-        "19I",
-        "27"
-      ],
-      "contentHtml": "<p>Zaradi popolne prometne zapore Slovenske ceste na odseku med Šubičevo ulico in Aškerčevo cesto bodo avtobusi na linijah <strong>1, 2, N3, N3B, 3G, 6, 6B, 9, 11B, 19B, 19I in 27</strong> od četrtka, 31. 12. 2026, od 21. ure do petka, 1. 1. 2027, do 5. ure vozili po obvoznih trasah.</p>\n<p><strong><u>Obvozne trase:</u></strong></p>\n<ul>\n<li><strong>linije 1, 6 in 6B:</strong> Slovenska – Šubičeva – Bleiweisova – Tržaška in enako v obratni smeri;</li>\n<li><strong>linija 9:</strong> Slovenska – Šubičeva – Bleiweisova – Aškerčeva – Barjanska in enako v obratni smeri;</li>\n<li><strong>linije 2, N3, N3B, 3G, 11B, 19B, 19I in 27:</strong> Slovenska – Šubičeva – Bleiweisova – Aškerčeva – Zoisova in enako v obratni smeri.</li>\n</ul>"
-    },
-    {
       "title": "Linija 68 ima obvoz",
       "date": "07.12.2026",
       "url": "https://www.lpp.si/obvoz/linija-68-ima-obvoz/",
@@ -62,23 +42,12 @@
     }
   ],
   "allLines": [
-    "1",
-    "2",
-    "3G",
-    "6",
-    "6B",
-    "9",
-    "11B",
     "12D",
     "16",
     "18",
     "18L",
-    "19B",
-    "19I",
     "27",
     "60",
-    "68",
-    "N3",
-    "N3B"
+    "68"
   ]
 }
