@@ -1,6 +1,13 @@
 {
   "detours": [
     {
+      "title": "Začasna prestavitev postajališča Glonarjeva",
+      "date": "02.01.2027",
+      "url": "https://www.lpp.si/obvoz/zacasna-prestavitev-postajalisca-glonarjeva/",
+      "lines": [],
+      "contentHtml": "<p data-pm-slice=\"1 1 []\">Spoštovani potniki,</p>\n<p>obveščamo vas, da bo zaradi rekonstrukcije Glonarjeve ulice od <strong>4. 1. 2027 do zaključka del avtobusno postajališče Glonarjeva (v smeri centra) začasno prestavljeno za približno 80 metrov nazaj</strong> glede na obstoječo lokacijo.</p>\n<p>Potnikom se zahvaljujemo za razumevanje.</p>\n<img src=\"https://raw.githubusercontent.com/TeamBusylj/LPPDetoursFetch/main/slike/b4618177888393575b6081ac9bbba54a.gif\">"
+    },
+    {
       "title": "Linija 68 ima obvoz",
       "date": "07.12.2026",
       "url": "https://www.lpp.si/obvoz/linija-68-ima-obvoz/",
